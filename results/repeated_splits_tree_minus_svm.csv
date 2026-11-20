@@ -1,0 +1,7 @@
+Split,Metric,Tree minus SVM mean,sd,min,max,Seeds tree higher,Seeds
+executable,Accuracy,0.0217,0.0029,0.0168,0.0282,20,20
+executable,Balanced acc,0.0529,0.0244,-0.0051,0.0957,19,20
+executable,Macro-F1,0.0682,0.0266,-0.0002,0.1027,19,20
+random,Accuracy,0.0215,0.0007,0.0201,0.0227,20,20
+random,Balanced acc,0.0593,0.0019,0.0548,0.0631,20,20
+random,Macro-F1,0.0781,0.0016,0.0757,0.0819,20,20

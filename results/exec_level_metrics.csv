@@ -1,0 +1,21 @@
+Model,Rule,Executables,Accuracy,Balanced acc,Macro-F1,Recall Benign,Recall DarkNexus,Recall Gafgyt,Recall Generic,Recall Mirai,Precision Benign,Precision DarkNexus,Precision Gafgyt,Precision Generic,Precision Mirai,F1 Benign,F1 DarkNexus,F1 Gafgyt,F1 Generic,F1 Mirai,Class,Flagged,Family correct (majority),Metric,Boot mean,CI2.5,CI97.5
+Linear SVM,majority vote,1434.0,0.9407,0.4284,0.4573,0.9988,0.0,0.25,0.0,0.8931,0.9354,0.0,1.0,0.0,0.9499,0.9661,0.0,0.4,0.0,0.9206,,,,,,,
+Linear SVM,30% flag then most frequent non-benign label,1434.0,0.9589,0.4378,0.4653,0.9988,0.0,0.25,0.0,0.9402,0.9628,0.0,1.0,0.0,0.9523,0.9805,0.0,0.4,0.0,0.9462,,,,,,,
+Linear SVM,Table 9 definition (flagged; family = majority of all windows),17.0,,,,,,,,,,,,,,,,,,,DarkNexus,17.0,0.0,,,,
+Linear SVM,Table 9 definition (flagged; family = majority of all windows),4.0,,,,,,,,,,,,,,,,,,,Gafgyt,4.0,1.0,,,,
+Linear SVM,Table 9 definition (flagged; family = majority of all windows),5.0,,,,,,,,,,,,,,,,,,,Generic,5.0,0.0,,,,
+Linear SVM,Table 9 definition (flagged; family = majority of all windows),552.0,,,,,,,,,,,,,,,,,,,Mirai,519.0,493.0,,,,
+Linear SVM,"majority vote (bootstrap over executables, 5000, seed 42)",,,,,,,,,,,,,,,,,,,,,,,Balanced acc,0.4306,0.3745,0.5762
+Linear SVM,"majority vote (bootstrap over executables, 5000, seed 42)",,,,,,,,,,,,,,,,,,,,,,,Macro-F1,0.448,0.3738,0.5762
+Linear SVM,"30% flag rule (bootstrap over executables, 5000, seed 42)",,,,,,,,,,,,,,,,,,,,,,,Balanced acc,0.4398,0.3848,0.587
+Linear SVM,"30% flag rule (bootstrap over executables, 5000, seed 42)",,,,,,,,,,,,,,,,,,,,,,,Macro-F1,0.4554,0.3825,0.5852
+Decision tree d=12,majority vote,1434.0,0.9777,0.4475,0.4735,1.0,0.0,0.25,0.0,0.9873,0.9919,0.0,1.0,0.0,0.9561,0.9959,0.0,0.4,0.0,0.9715,,,,,,,
+Decision tree d=12,30% flag then most frequent non-benign label,1434.0,0.9812,0.4494,0.475,0.9988,0.0,0.25,0.0,0.9982,0.9988,0.0,1.0,0.0,0.9549,0.9988,0.0,0.4,0.0,0.9761,,,,,,,
+Decision tree d=12,Table 9 definition (flagged; family = majority of all windows),17.0,,,,,,,,,,,,,,,,,,,DarkNexus,17.0,0.0,,,,
+Decision tree d=12,Table 9 definition (flagged; family = majority of all windows),4.0,,,,,,,,,,,,,,,,,,,Gafgyt,4.0,1.0,,,,
+Decision tree d=12,Table 9 definition (flagged; family = majority of all windows),5.0,,,,,,,,,,,,,,,,,,,Generic,5.0,0.0,,,,
+Decision tree d=12,Table 9 definition (flagged; family = majority of all windows),552.0,,,,,,,,,,,,,,,,,,,Mirai,551.0,545.0,,,,
+Decision tree d=12,"majority vote (bootstrap over executables, 5000, seed 42)",,,,,,,,,,,,,,,,,,,,,,,Balanced acc,0.4498,0.3961,0.5968
+Decision tree d=12,"majority vote (bootstrap over executables, 5000, seed 42)",,,,,,,,,,,,,,,,,,,,,,,Macro-F1,0.4642,0.3917,0.5931
+Decision tree d=12,"30% flag rule (bootstrap over executables, 5000, seed 42)",,,,,,,,,,,,,,,,,,,,,,,Balanced acc,0.4515,0.3988,0.5992
+Decision tree d=12,"30% flag rule (bootstrap over executables, 5000, seed 42)",,,,,,,,,,,,,,,,,,,,,,,Macro-F1,0.4651,0.3936,0.595

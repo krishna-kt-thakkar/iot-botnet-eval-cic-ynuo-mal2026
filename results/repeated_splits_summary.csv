@@ -1,0 +1,7 @@
+Model,Split,Seeds,Accuracy mean,Accuracy sd,Accuracy min,Accuracy max,Balanced acc mean,Balanced acc sd,Balanced acc min,Balanced acc max,Macro-F1 mean,Macro-F1 sd,Macro-F1 min,Macro-F1 max,Test windows in seen executables (%) mean
+Decision tree d=12,executable,20,0.939,0.0088,0.9081,0.9503,0.5123,0.0436,0.3908,0.5517,0.5272,0.0507,0.3795,0.5593,0.0
+Decision tree d=12,random,20,0.9435,0.0003,0.9429,0.9439,0.5191,0.0016,0.517,0.5218,0.5395,0.0013,0.5378,0.5418,100.0
+Decision tree d=12,sgkf,20,0.945,0.0004,0.9444,0.9461,0.5457,0.0007,0.5436,0.5466,0.5577,0.0005,0.5567,0.5585,0.0
+Linear SVM,executable,20,0.9174,0.009,0.8881,0.9335,0.4594,0.0299,0.3886,0.4931,0.459,0.0338,0.3719,0.493,0.0
+Linear SVM,random,20,0.922,0.0006,0.9209,0.9231,0.4598,0.0018,0.4561,0.4625,0.4614,0.0017,0.4575,0.4642,100.0
+Linear SVM,sgkf,20,0.9246,0.001,0.9227,0.926,0.4986,0.001,0.497,0.5001,0.4953,0.0015,0.492,0.4981,0.0

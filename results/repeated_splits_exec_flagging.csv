@@ -1,0 +1,3 @@
+model,flag_mean,flag_min,flag_max,fp_mean,fp_max
+Decision tree d=12,99.818,99.48,100.0,1.0,5
+Linear SVM,95.39,93.59,97.4,1.3,4

@@ -1,0 +1,7 @@
+Model,Metric,Seeds,Random minus executable mean,sd,min,max,Seeds where random is higher
+Decision tree d=12,Accuracy,20,0.0044,0.0088,-0.0066,0.0356,13
+Decision tree d=12,Balanced acc,20,0.0068,0.0441,-0.0344,0.131,6
+Decision tree d=12,Macro-F1,20,0.0123,0.0512,-0.0213,0.161,7
+Linear SVM,Accuracy,20,0.0046,0.009,-0.0123,0.0341,14
+Linear SVM,Balanced acc,20,0.0003,0.0302,-0.0306,0.0723,10
+Linear SVM,Macro-F1,20,0.0024,0.0343,-0.0306,0.0913,10
