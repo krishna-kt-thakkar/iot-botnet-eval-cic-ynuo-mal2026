@@ -8,7 +8,7 @@ Code, SHA-256 executable split indices, and result CSVs for the manuscript:
 
 In sandbox captures, one binary produces many 10-packet windows (1 to 2,138 windows per malware executable and 20 to 81 per benign executable here). Splitting rows at random leaks windows from the same executable across training and test sets, while class imbalance hides minority-family errors under aggregate accuracy. This repository provides the SHA-256 executable-disjoint split, all training/evaluation/figure scripts, and the archived CSV tables supporting the paper.
 
-**Quick reproduction guide:** Run `02_train_and_evaluate.py` on the raw x86 `pcap.csv` to reproduce Tables 2, 4, 6, 7 (except AUC), 8 (rows 1--7), and 12a and export `pcap_x86_cleaned_with_split.csv`. Then run `03_make_figures.py` (Figs. 1--12, Table 12b), `04_zero_recall_check.py` (Table 5b, Section 5.1), `05_additional_checks.py` (Tables 5a, 7 AUC, 8 trivial rows, 10, 15, Section 5.2), `main_pipeline_and_bootstrap.py` (Table 8 balanced tree/logistic regression, Table 11), and `new_experiments.py` + `summarize.py` (Tables 9, 12c, Section 3.2, Section 4.10, Fig. 13).
+**Quick reproduction guide:** Run `02_train_and_evaluate.py` on the raw x86 `pcap.csv` to reproduce Tables 2, 4, 6, 7 (except AUC), 8 (rows 1--7), and 12a and export `pcap_x86_cleaned_with_split.csv`. Then run `03_make_figures.py` (Figs. 1--12, Table 12b), `04_zero_recall_check.py` (Table 5b, Section 5.1), `05_additional_checks.py` (Tables 5a, 7 AUC, 8 trivial rows, 10, A.3, Section 5.2), `main_pipeline_and_bootstrap.py` (Table 8 balanced tree/logistic regression, Table 11), and `new_experiments.py` + `summarize.py` (Tables 9, 12c, Section 3.2, Section 4.10, Fig. 13).
 
 ## 1. Dataset and split
 
@@ -95,7 +95,7 @@ In the 5,000-resample window-level cluster bootstrap over executables, the depth
 | Table 5a (class profiles incl. Unknown) | `scripts/05_additional_checks.py` | `class_profiles_cleaned.csv` |
 | Table 5b & Section 5.1 (distance & deep tree) | `scripts/04_zero_recall_check.py` | `zero_recall_check_gap_to_mirai.csv`, `zero_recall_check_recall.csv` |
 | Table 6 (`k`, `C`, weight sweep on val fold) | `scripts/02_train_and_evaluate.py` | `feature_selection_validation.csv`, `hyperparameter_validation.csv` |
-| Table 7 & Table 14 (CM, per-class, ROC AUC) | `scripts/02_train_and_evaluate.py`, `05_additional_checks.py` | `confusion_matrix_final_model.csv`, `per_class_report_final_model.csv`, `roc_auc_per_class.csv`, `confusion_matrix_svm_recomputed.csv` |
+| Table 7 & Table A.2 (CM, per-class, ROC AUC) | `scripts/02_train_and_evaluate.py`, `05_additional_checks.py` | `confusion_matrix_final_model.csv`, `per_class_report_final_model.csv`, `roc_auc_per_class.csv`, `confusion_matrix_svm_recomputed.csv` |
 | Table 8 (all 11 model/baseline rows) | `02_train_and_evaluate.py`, `main_pipeline_and_bootstrap.py`, `05_additional_checks.py` | `model_comparison_test.csv`, `fair_comparison_recomputed.csv`, `baseline_comparisons_trivial.csv` |
 | Table 9 (executable-level confusion & vote) | `scripts/new_experiments.py` (`part1`) | `exec_level_metrics.csv`, `exec_level_table_linear.csv`, `exec_level_table_decision.csv`, `exec_level_confusion_majority_linear.csv`, `exec_level_confusion_majority_decision.csv`, `exec_level_confusion_flagrule_linear.csv`, `exec_level_confusion_flagrule_decision.csv` |
 | Table 10 (threshold sweep 10%--90%) | `scripts/05_additional_checks.py` | `executable_threshold_sweep.csv` |
@@ -105,7 +105,9 @@ In the 5,000-resample window-level cluster bootstrap over executables, the depth
 | Table 12c & Fig. 13 (20 repeated splits) | `scripts/new_experiments.py` (`part2`, `part2b`) + `scripts/summarize.py` | `repeated_splits_per_seed.csv`, `repeated_splits_per_seed_0_2.csv`, `repeated_splits_per_seed_1_2.csv`, `repeated_execrandom_per_seed_0_2.csv`, `repeated_execrandom_per_seed_1_2.csv`, `repeated_splits_summary.csv`, `repeated_splits_paired_differences.csv`, `repeated_splits_tree_minus_svm.csv`, `repeated_splits_exec_flagging.csv` |
 | Section 4.10 (`StratifiedGroupKFold` check) | `scripts/new_experiments.py` (`part2c`) | `sgkf_rare_class_check.csv` |
 | Section 5.2 (tolerance `1e-2` vs `1e-4`) | `scripts/05_additional_checks.py` | `tolerance_check.csv` |
-| Table 15 (parameter count & local timing) | `scripts/05_additional_checks.py` | `model_size_timing.csv` |
+| Table A.3 (parameter count & local timing) | `scripts/05_additional_checks.py` | `model_size_timing.csv` |
+
+*Note on Table A.3 timings:* Table A.3 in the paper reports single-core inference times measured on an Intel Xeon 2.10 GHz server (14.3 ms linear, 11.3 ms tree), whereas `results/model_size_timing.csv` records a local benchmark run (11.94 ms linear, 15.74 ms tree).
 
 ## 5. Reproducing the experiments
 
