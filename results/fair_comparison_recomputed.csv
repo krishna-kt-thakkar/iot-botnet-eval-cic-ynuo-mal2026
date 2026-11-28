@@ -1,0 +1,6 @@
+Model,Accuracy,Balanced acc,Macro-F1,Weighted F1,Recall Benign,Recall DarkNexus,Recall Gafgyt,Recall Generic,Recall Mirai,Precision Benign,Precision DarkNexus,Precision Gafgyt,Precision Generic,Precision Mirai
+"Linear SVM (balanced, main)",0.923,0.4991,0.494,0.9071,0.9892,0.0,0.5506,0.0,0.9556,0.8698,0.0,0.6456,0.0,0.9442
+Decision tree d=12 (unweighted),0.9448,0.546,0.5575,0.9288,0.9743,0.0,0.7727,0.0,0.9832,0.9385,0.0,0.9871,0.0,0.9463
+Decision tree d=12 (balanced),0.4457,0.635,0.373,0.53,0.9876,0.6292,0.7973,0.4689,0.292,0.9124,0.043,0.2078,0.0318,0.9532
+Logistic regression (unweighted),0.9272,0.3937,0.3879,0.904,0.968,0.0,0.0218,0.0,0.9789,0.9256,0.0,0.2411,0.0,0.929
+Logistic regression (balanced),0.3658,0.6388,0.3986,0.4244,0.9927,0.7226,0.7884,0.5087,0.1815,0.8742,0.0423,0.5266,0.0245,0.9574

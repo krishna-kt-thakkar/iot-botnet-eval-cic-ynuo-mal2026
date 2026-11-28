@@ -1,0 +1,7 @@
+model,split,Benign,DarkNexus,Gafgyt,Generic,Mirai
+LinearSVC (final),train,0.9897,0.0,0.2517,0.0026,0.9586
+LinearSVC (final),test,0.9891,0.0,0.5506,0.0,0.9557
+Decision tree (depth 12),train,0.9829,0.0107,0.5784,0.0147,0.9872
+Decision tree (depth 12),test,0.976,0.0,0.7727,0.0,0.9829
+Decision tree (no depth limit),train,1.0,1.0,1.0,1.0,1.0
+Decision tree (no depth limit),test,0.9505,0.0437,0.7799,0.0308,0.9297

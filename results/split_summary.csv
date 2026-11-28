@@ -1,0 +1,6 @@
+,train_rows,test_rows,train_hashes,test_hashes
+Mirai,213011,106515,1105,552
+Benign,54903,27431,1714,856
+DarkNexus,6635,3298,33,17
+Gafgyt,4995,2472,8,4
+Generic,2647,1429,7,5

@@ -1,0 +1,7 @@
+MalwareFamily,rows,unique_hashes,pct_rows
+Mirai,319526,1657,70.25
+Benign,82334,2570,18.1
+Unknown,31512,174,6.93
+DarkNexus,9933,50,2.18
+Gafgyt,7467,12,1.64
+Generic,4076,12,0.9

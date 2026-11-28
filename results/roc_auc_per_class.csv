@@ -1,0 +1,7 @@
+class,auc
+Benign,0.996
+DarkNexus,0.659
+Gafgyt,0.893
+Generic,0.753
+Mirai,0.913
+Macro average,0.843

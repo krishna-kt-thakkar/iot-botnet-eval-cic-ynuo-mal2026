@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "Executable-disjoint evaluation of a linear Support Vector Machine for Internet of Things botnet family detection from x86 network features of the CIC-YNU-IoTMal 2026 dataset"
+message: "If you use these scripts, split indices, or result tables, please cite this work as below."
+type: software
+authors:
+  - given-names: Krishna
+    family-names: Thakkar
+    email: krishna.24mei10114@vitbhopal.ac.in
+    affiliation: "VIT Bhopal University, Sehore, India"
+  - given-names: Narottam Das
+    family-names: Patel
+    email: narottamdaspatel@vitbhopal.ac.in
+    affiliation: "VIT Bhopal University, Sehore, India"
+repository-code: "https://github.com/krishna-kt-thakkar/iot-botnet-eval-cic-ynuo-mal2026"
+license: MIT
+year: 2026
+keywords:
+  - botnet detection
+  - class imbalance
+  - executable-disjoint evaluation
+  - feature selection
+  - Internet of Things
+  - support vector machine

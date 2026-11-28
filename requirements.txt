@@ -3,3 +3,4 @@ scikit-learn==1.9.1   # main pipeline in paper used 1.8.0 (score differences <= 
 pandas>=2.2.0
 numpy>=1.26.0
 matplotlib>=3.8.0
+seaborn>=0.13.0
