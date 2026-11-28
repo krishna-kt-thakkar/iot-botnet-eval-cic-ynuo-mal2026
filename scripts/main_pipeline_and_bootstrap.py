@@ -1,5 +1,5 @@
-"""Independent re-run from the cleaned+split CSV (written by me, not taken from the package).
-Pipeline as in the paper: Unknown removed, 37 numeric features, SelectKBest(f_classif,k=25) and
+"""Main model comparison pipeline and 5,000-resample executable cluster bootstrap.
+Pipeline: Unknown removed, 37 numeric features, SelectKBest(f_classif, k=25) and
 StandardScaler fitted on train only. Outputs go to the directory given as argv[2]."""
 import sys, os, json
 import numpy as np, pandas as pd
@@ -15,7 +15,7 @@ os.makedirs(out, exist_ok=True)
 L = ['Benign', 'DarkNexus', 'Gafgyt', 'Generic', 'Mirai']
 raw = pd.read_csv(csv)
 
-# ---- Fig. 3 / windows-per-executable table (includes Unknown, as in the package CSV)
+# ---- Windows-per-executable summary (includes Unknown for Fig. 3)
 g = raw.groupby(['MalwareFamily', 'Hash']).size().rename('n').reset_index()
 st = g.groupby('MalwareFamily')['n'].describe()
 st.to_csv(f'{out}/windows_per_executable_stats_recomputed.csv')

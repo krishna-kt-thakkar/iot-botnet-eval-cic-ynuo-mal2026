@@ -1,5 +1,5 @@
-"""New experiments for the revised manuscript. Real data only (cleaned x86 CSV with the authors' split column).
-usage: python3 -I new_experiments.py <csv> <outdir> part1|part3|part2 [seed_start seed_stop seed_step]"""
+"""Executable-level evaluation, duplicate feature audit, and repeated-split stability experiments.
+Usage: python3 -I new_experiments.py <csv> <outdir> part1|part3|part2|part2b|part2c [seed_start seed_stop seed_step]"""
 import sys, os, warnings
 import numpy as np, pandas as pd
 import sklearn
