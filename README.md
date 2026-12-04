@@ -2,7 +2,7 @@
 
 Code, SHA-256 executable split indices, and result CSVs for the manuscript:
 
-> **Executable-disjoint evaluation of a linear Support Vector Machine for Internet of Things botnet family detection from x86 network features of the CIC-YNU-IoTMal 2026 dataset**  
+> **Evaluating a linear Support Vector Machine for IoT botnet family detection on unseen executables in CIC-YNU-IoTMal 2026**  
 > Krishna Thakkar (<krishna.24mei10114@vitbhopal.ac.in>), Narottam Das Patel (<narottamdaspatel@vitbhopal.ac.in>)  
 > VIT Bhopal University, Sehore, India
 
@@ -167,7 +167,7 @@ See [`CITATION.cff`](CITATION.cff) or use:
 
 ```bibtex
 @unpublished{thakkar2026executable,
-  title  = {Executable-disjoint evaluation of a linear Support Vector Machine for Internet of Things botnet family detection from x86 network features of the {CIC-YNU-IoTMal} 2026 dataset},
+  title  = {Evaluating a linear Support Vector Machine for {IoT} botnet family detection on unseen executables in {CIC-YNU-IoTMal} 2026},
   author = {Thakkar, Krishna and Patel, Narottam Das},
   year   = {2026},
   note   = {Manuscript in preparation. Code and splits available at \url{https://github.com/krishna-kt-thakkar/iot-botnet-eval-cic-ynuo-mal2026}}

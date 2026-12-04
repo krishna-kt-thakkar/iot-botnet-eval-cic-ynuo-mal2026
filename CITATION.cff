@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Executable-disjoint evaluation of a linear Support Vector Machine for Internet of Things botnet family detection from x86 network features of the CIC-YNU-IoTMal 2026 dataset"
+title: "Evaluating a linear Support Vector Machine for IoT botnet family detection on unseen executables in CIC-YNU-IoTMal 2026"
 message: "If you use these scripts, split indices, or result tables, please cite this work as below."
 type: software
 authors:
